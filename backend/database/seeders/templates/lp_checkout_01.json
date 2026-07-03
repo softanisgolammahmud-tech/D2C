@@ -1,0 +1,72 @@
+{
+  "key": "lp_checkout_01",
+  "name": "Minimal Buy Now",
+  "category": "single_product_checkout",
+  "description": "Minimal single-product checkout page: hero, pricing offer with buy CTA, guarantee and footer.",
+  "sort_order": 3,
+  "schema": {
+    "pageType": "single_product_checkout",
+    "templateKey": "lp_checkout_01",
+    "theme": {
+      "primaryColor": "#111827",
+      "accentColor": "#2563eb",
+      "fontHeading": "Inter",
+      "fontBody": "Inter"
+    },
+    "seo": {
+      "title": "Buy Now",
+      "description": "Premium product, simple checkout",
+      "ogImage": null
+    },
+    "settings": {
+      "stickyOrderButton": false,
+      "whatsappEnabled": false,
+      "animationIntensity": "subtle"
+    },
+    "sections": [
+      {
+        "id": "hero-1",
+        "type": "hero_single_product",
+        "props": {
+          "headline": "Premium quality, delivered to you",
+          "subheadline": "Minimal design. Maximum value.",
+          "badgeText": "",
+          "imageUrl": "",
+          "ctaText": "Buy Now",
+          "ctaAction": "add_to_cart",
+          "productBinding": null
+        }
+      },
+      {
+        "id": "pricing-1",
+        "type": "pricing_offer",
+        "props": {
+          "title": "Simple, honest pricing",
+          "offerText": "",
+          "showCompareAtPrice": true,
+          "ctaText": "Buy Now",
+          "ctaAction": "add_to_cart",
+          "productBinding": null
+        }
+      },
+      {
+        "id": "guarantee-1",
+        "type": "guarantee_box",
+        "props": {
+          "title": "7-day easy return",
+          "description": "Not happy with the product? Return it within 7 days for a full refund.",
+          "badgeText": "100% money back"
+        }
+      },
+      {
+        "id": "footer-1",
+        "type": "footer",
+        "props": {
+          "shopName": "",
+          "note": "All rights reserved.",
+          "links": []
+        }
+      }
+    ]
+  }
+}

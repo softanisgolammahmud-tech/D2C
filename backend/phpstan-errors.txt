@@ -1,0 +1,86 @@
+﻿vendor\bin\phpstan : Note: Using configuration file C:\xampp\htdocs\D2C\backend\phpstan.neon.
+At C:\Users\Softanis PC9\AppData\Local\Temp\ps-script-6e5a73e6-7f84-4d92-95d2-fd1375eab848.ps1:104 char:33
++ ... 2C\backend; vendor\bin\phpstan analyse --memory-limit=1G --error-form ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Note: Using con...d\phpstan.neon.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   0/146 [>---------------------------]   0%
+ 146/146 [============================] 100%
+
+Instructions for interpreting errors
+---------
+
+Each error has an associated identifier, like `argument.type`
+or `return.missing`.
+
+Each error identifier has documentation at URL https://phpstan.org/error-identifiers/<identifier>
+This page contains code example, explanation why is this an error
+and instruction how to fix it.
+Before fixing the error, fetch the documentation page for its identifier.
+
+The error usually indicates a real bug or incorrect type in the code. Fix the underlying cause, do not just make the 
+error go away.
+Do not add `@phpstan-ignore` comments, `@phpstan-ignore-next-line` comments, or baseline entries to suppress the error.
+Do not use assert() or inline @var PHPDoc tag to override PHPStan's inferred type.
+Do not add type casts just to silence errors.
+Do not widen parameter or return types just to make the error go away.
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Actions\AdjustVariantStockAction.php:28:Method App\Domain\Catalog\Actions\AdjustVariantStockAction::execute() should return App\Domain\Catalog\Models\ProductVariant but returns Illuminate\Database\Eloquent\Model|null. [identifier=return.type]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Category.php:29:Method App\Domain\Catalog\Models\Category::merchant() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Category.php:34:Method App\Domain\Catalog\Models\Category::parent() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Category.php:39:Method App\Domain\Catalog\Models\Category::children() return type with generic class Illuminate\Database\Eloquent\Relations\HasMany does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Category.php:44:Method App\Domain\Catalog\Models\Category::products() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsToMany does not specify its types: TRelatedModel, TDeclaringModel, TPivotModel, TAccessor (2-4 required) [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Product.php:34:Method App\Domain\Catalog\Models\Product::merchant() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Product.php:39:Method App\Domain\Catalog\Models\Product::variants() return type with generic class Illuminate\Database\Eloquent\Relations\HasMany does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Product.php:44:Method App\Domain\Catalog\Models\Product::images() return type with generic class Illuminate\Database\Eloquent\Relations\HasMany does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Product.php:49:Method App\Domain\Catalog\Models\Product::categories() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsToMany does not specify its types: TRelatedModel, TDeclaringModel, TPivotModel, TAccessor (2-4 required) [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\Product.php:56:Method App\Domain\Catalog\Models\Product::defaultVariant() should return App\Domain\Catalog\Models\ProductVariant|null but returns Illuminate\Database\Eloquent\Model|null. [identifier=return.type]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\ProductImage.php:24:Method App\Domain\Catalog\Models\ProductImage::product() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\ProductImage.php:29:Method App\Domain\Catalog\Models\ProductImage::variant() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\ProductVariant.php:30:Method App\Domain\Catalog\Models\ProductVariant::product() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Models\ProductVariant.php:35:Method App\Domain\Catalog\Models\ProductVariant::images() return type with generic class Illuminate\Database\Eloquent\Relations\HasMany does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Repositories\CategoryRepository.php:12:Method App\Domain\Catalog\Repositories\CategoryRepository::listForMerchant() return type with generic class Illuminate\Database\Eloquent\Collection does not specify its types: TKey, TModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Repositories\ProductRepository.php:13:Method App\Domain\Catalog\Repositories\ProductRepository::queryForMerchant() return type with generic class Illuminate\Database\Eloquent\Builder does not specify its types: TModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Repositories\ProductRepository.php:18:Method App\Domain\Catalog\Repositories\ProductRepository::paginateForMerchant() has parameter $filters with no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Repositories\ProductRepository.php:18:Method App\Domain\Catalog\Repositories\ProductRepository::paginateForMerchant() return type with generic interface Illuminate\Contracts\Pagination\LengthAwarePaginator does not specify its types: TKey, TValue [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Repositories\ProductRepository.php:44:Method App\Domain\Catalog\Repositories\ProductRepository::findForMerchant() should return App\Domain\Catalog\Models\Product but returns Illuminate\Database\Eloquent\Model. [identifier=return.type]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Repositories\ProductRepository.php:52:Method App\Domain\Catalog\Repositories\ProductRepository::findBySlugForMerchant() should return App\Domain\Catalog\Models\Product but returns Illuminate\Database\Eloquent\Model. [identifier=return.type]
+C:\xampp\htdocs\D2C\backend\app\Domain\Catalog\Repositories\ProductRepository.php:58:Method App\Domain\Catalog\Repositories\ProductRepository::activeForStorefront() return type with generic interface Illuminate\Contracts\Pagination\LengthAwarePaginator does not specify its types: TKey, TValue [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Actions\CreateCodOrderAction.php:32:Unable to resolve the template type TKey in call to function collect [identifier=argument.templateType]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Actions\CreateCodOrderAction.php:32:Unable to resolve the template type TValue in call to function collect [identifier=argument.templateType]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Actions\CreateCodOrderAction.php:57:Using nullsafe property access "?->price_minor" on left side of ?? is unnecessary. Use -> instead. [identifier=nullsafe.neverNull]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Actions\CreateCodOrderAction.php:127:Method App\Domain\Order\Actions\CreateCodOrderAction::resolveVariant() should return App\Domain\Catalog\Models\ProductVariant|null but returns Illuminate\Database\Eloquent\Model|null. [identifier=return.type]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Models\Customer.php:25:Method App\Domain\Order\Models\Customer::merchant() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Models\Customer.php:30:Method App\Domain\Order\Models\Customer::orders() return type with generic class Illuminate\Database\Eloquent\Relations\HasMany does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Models\OrderItem.php:34:Method App\Domain\Order\Models\OrderItem::order() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Models\OrderItem.php:39:Method App\Domain\Order\Models\OrderItem::product() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Models\OrderItem.php:44:Method App\Domain\Order\Models\OrderItem::variant() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Repositories\CustomerRepository.php:12:Method App\Domain\Order\Repositories\CustomerRepository::paginateForMerchant() return type with generic interface Illuminate\Contracts\Pagination\LengthAwarePaginator does not specify its types: TKey, TValue [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Order\Repositories\OrderRepository.php:12:Method App\Domain\Order\Repositories\OrderRepository::paginateForMerchant() return type with generic interface Illuminate\Contracts\Pagination\LengthAwarePaginator does not specify its types: TKey, TValue [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Security\Models\ActivityLog.php:35:Method App\Domain\Security\Models\ActivityLog::actor() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Domain\Security\Models\ActivityLog.php:40:Method App\Domain\Security\Models\ActivityLog::merchant() return type with generic class Illuminate\Database\Eloquent\Relations\BelongsTo does not specify its types: TRelatedModel, TDeclaringModel [identifier=missingType.generics]
+C:\xampp\htdocs\D2C\backend\app\Http\Controllers\Api\V1\Store\ProductController.php:48:Cannot access property $value on string. [identifier=property.nonObject]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\Catalog\AdjustVariantStockRequest.php:18:Method App\Http\Requests\Merchant\Catalog\AdjustVariantStockRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\Catalog\StoreCategoryRequest.php:19:Method App\Http\Requests\Merchant\Catalog\StoreCategoryRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\Catalog\StoreProductRequest.php:20:Method App\Http\Requests\Merchant\Catalog\StoreProductRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\Catalog\UpdateCategoryRequest.php:20:Method App\Http\Requests\Merchant\Catalog\UpdateCategoryRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\Catalog\UpdateProductRequest.php:21:Method App\Http\Requests\Merchant\Catalog\UpdateProductRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\Catalog\UploadProductImageRequest.php:18:Method App\Http\Requests\Merchant\Catalog\UploadProductImageRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\LoginRequest.php:16:Method App\Http\Requests\Merchant\LoginRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Merchant\Orders\UpdateOrderStatusRequest.php:22:Method App\Http\Requests\Merchant\Orders\UpdateOrderStatusRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Requests\Store\StoreCodOrderRequest.php:16:Method App\Http\Requests\Store\StoreCodOrderRequest::rules() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\CategoryResource.php:14:Method App\Http\Resources\CategoryResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\CustomerResource.php:14:Method App\Http\Resources\CustomerResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\MerchantResource.php:14:Method App\Http\Resources\MerchantResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\OrderItemResource.php:14:Method App\Http\Resources\OrderItemResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\ProductImageResource.php:15:Method App\Http\Resources\ProductImageResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\ProductResource.php:14:Method App\Http\Resources\ProductResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\ProductResource.php:23:Cannot access property $value on string. [identifier=property.nonObject]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\ProductResource.php:23:Using nullsafe property access on non-nullable type string. Use -> instead. [identifier=nullsafe.neverNull]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\ProductVariantResource.php:14:Method App\Http\Resources\ProductVariantResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\StoreResource.php:14:Method App\Http\Resources\StoreResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\StoreResource.php:20:Cannot access property $value on string. [identifier=property.nonObject]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\StoreResource.php:20:Using nullsafe property access on non-nullable type string. Use -> instead. [identifier=nullsafe.neverNull]
+C:\xampp\htdocs\D2C\backend\app\Http\Resources\UserResource.php:14:Method App\Http\Resources\UserResource::toArray() return type has no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Support\ActivityLogWriter.php:14:Method App\Support\ActivityLogWriter::write() has parameter $metadata with no value type specified in iterable type array. [identifier=missingType.iterableValue]
+C:\xampp\htdocs\D2C\backend\app\Support\ActivityLogWriter.php:23:Using nullsafe property access "?->value" on left side of ?? is unnecessary. Use -> instead. [identifier=nullsafe.neverNull]

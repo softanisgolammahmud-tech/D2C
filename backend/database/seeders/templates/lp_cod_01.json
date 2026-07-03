@@ -1,0 +1,86 @@
+{
+  "key": "lp_cod_01",
+  "name": "Hero + Benefits + COD",
+  "category": "single_product_cod",
+  "description": "Classic single-product COD funnel: hero, benefits grid, testimonials, COD order form and footer.",
+  "sort_order": 1,
+  "schema": {
+    "pageType": "single_product_cod",
+    "templateKey": "lp_cod_01",
+    "theme": {
+      "primaryColor": "#111827",
+      "accentColor": "#ef4444",
+      "fontHeading": "Inter",
+      "fontBody": "Inter"
+    },
+    "seo": {
+      "title": "Special Offer",
+      "description": "Order today with cash on delivery",
+      "ogImage": null
+    },
+    "settings": {
+      "stickyOrderButton": true,
+      "whatsappEnabled": false,
+      "animationIntensity": "subtle"
+    },
+    "sections": [
+      {
+        "id": "hero-1",
+        "type": "hero_single_product",
+        "props": {
+          "headline": "Stop hair fall naturally",
+          "subheadline": "Trusted by 10,000+ happy customers across Bangladesh",
+          "badgeText": "Limited offer today",
+          "imageUrl": "",
+          "ctaText": "Order Now",
+          "ctaAction": "open_order_form",
+          "productBinding": null
+        }
+      },
+      {
+        "id": "benefits-1",
+        "type": "benefits_grid",
+        "props": {
+          "title": "Why customers love it",
+          "items": [
+            { "emoji": "🌿", "title": "100% natural", "description": "Herbal ingredients, no harsh chemicals" },
+            { "emoji": "⚡", "title": "Visible results", "description": "Noticeable improvement within 30 days" },
+            { "emoji": "🚚", "title": "Cash on delivery", "description": "Pay only when it reaches your door" }
+          ]
+        }
+      },
+      {
+        "id": "testimonials-1",
+        "type": "testimonial_slider",
+        "props": {
+          "title": "What customers say",
+          "items": [
+            { "name": "Rahim U.", "quote": "Excellent product, delivery was fast!", "location": "Dhaka", "rating": 5 },
+            { "name": "Fatema K.", "quote": "Exactly as described. Recommended.", "location": "Chattogram", "rating": 5 }
+          ]
+        }
+      },
+      {
+        "id": "order-form-1",
+        "type": "cod_order_form",
+        "props": {
+          "title": "Order now — pay on delivery",
+          "subtitle": "Fill in your details, we will call to confirm",
+          "fields": ["name", "phone", "address", "district", "upazila"],
+          "buttonText": "Confirm Order",
+          "successMessage": "Thank you! We will call you shortly to confirm your order.",
+          "productBinding": null
+        }
+      },
+      {
+        "id": "footer-1",
+        "type": "footer",
+        "props": {
+          "shopName": "",
+          "note": "All rights reserved.",
+          "links": []
+        }
+      }
+    ]
+  }
+}

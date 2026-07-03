@@ -1,0 +1,86 @@
+{
+  "key": "lp_cod_02",
+  "name": "Video Sales COD",
+  "category": "single_product_cod",
+  "description": "Video-led COD funnel: video hero, pricing offer, COD order form, FAQ and mobile sticky CTA.",
+  "sort_order": 2,
+  "schema": {
+    "pageType": "single_product_cod",
+    "templateKey": "lp_cod_02",
+    "theme": {
+      "primaryColor": "#0f172a",
+      "accentColor": "#16a34a",
+      "fontHeading": "Inter",
+      "fontBody": "Inter"
+    },
+    "seo": {
+      "title": "Watch & Order",
+      "description": "See the product in action and order with cash on delivery",
+      "ogImage": null
+    },
+    "settings": {
+      "stickyOrderButton": true,
+      "whatsappEnabled": true,
+      "animationIntensity": "subtle"
+    },
+    "sections": [
+      {
+        "id": "video-hero-1",
+        "type": "video_hero",
+        "props": {
+          "headline": "See it in action",
+          "subheadline": "Watch the 60 second demo before you order",
+          "videoUrl": "",
+          "ctaText": "Order Now",
+          "ctaAction": "open_order_form",
+          "productBinding": null
+        }
+      },
+      {
+        "id": "pricing-1",
+        "type": "pricing_offer",
+        "props": {
+          "title": "Today only offer",
+          "offerText": "Free delivery on every order",
+          "showCompareAtPrice": true,
+          "ctaText": "Claim Offer",
+          "ctaAction": "open_order_form",
+          "productBinding": null
+        }
+      },
+      {
+        "id": "order-form-1",
+        "type": "cod_order_form",
+        "props": {
+          "title": "Order now — pay on delivery",
+          "subtitle": "We deliver nationwide within 2-4 days",
+          "fields": ["name", "phone", "address", "district", "upazila"],
+          "buttonText": "Confirm Order",
+          "successMessage": "Thank you! We will call you shortly to confirm your order.",
+          "productBinding": null
+        }
+      },
+      {
+        "id": "faq-1",
+        "type": "faq_accordion",
+        "props": {
+          "title": "Frequently asked questions",
+          "items": [
+            { "question": "How long does delivery take?", "answer": "Inside Dhaka 1-2 days, outside Dhaka 2-4 days." },
+            { "question": "Can I pay on delivery?", "answer": "Yes, cash on delivery is available nationwide." },
+            { "question": "Can I return the product?", "answer": "Yes, 7-day easy return if the product is unused." }
+          ]
+        }
+      },
+      {
+        "id": "sticky-cta-1",
+        "type": "sticky_cta_bar",
+        "props": {
+          "text": "Special price ends soon",
+          "buttonText": "Order Now",
+          "ctaAction": "open_order_form"
+        }
+      }
+    ]
+  }
+}

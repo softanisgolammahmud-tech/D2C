@@ -1,0 +1,11 @@
+{
+  "name": "d2c-frontend",
+  "private": true,
+  "workspaces": ["admin-merchant", "admin-super", "storefront", "packages/*"],
+  "scripts": {
+    "dev:merchant": "npm run dev --workspace=admin-merchant",
+    "dev:super": "npm run dev --workspace=admin-super",
+    "dev:storefront": "npm run dev --workspace=storefront",
+    "build": "npm run build --workspaces --if-present"
+  }
+}
